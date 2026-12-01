@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Krish Malik</title>
+  <meta name="description" content="Krish Malik: ML researcher working on efficient Vision Transformers, representation learning and symmetry, and scientific machine learning. Founder of Delta-V, an intelligence layer for CFD solvers.">
+  <meta name="author" content="Krish Malik">
+  <link rel="canonical" href="https://krishoncloud.github.io/">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+
+    <header class="intro">
+      <div class="intro-text">
+        <h1>Krish Malik</h1>
+        <p class="tagline"><span>Founder, Delta-V</span>&nbsp;| <span>ML Researcher</span>&nbsp;| <span>2x Google Summer of Code Contributor</span>&nbsp;| <span>2x NeurIPS Workshop Author</span></p>
+        <p class="affil">B.Tech, Computer Science &amp; Engineering (AI &amp; ML), Maharaja Agrasen Institute of Technology (MAIT), Delhi, India</p>
+        <ul class="links">
+          <li><a href="mailto:krishmalikus@gmail.com">Email</a></li>
+          <li><a href="https://scholar.google.com/citations?user=vFVFeqgAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+          <li><a href="https://github.com/krishoncloud" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/krish-malik-0933822b3/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="cv.pdf">CV</a></li>
+        </ul>
+      </div>
+      <div class="photo"><span aria-hidden="true">KM</span><div class="photo-img" role="img" aria-label="Photo of Krish Malik"></div></div>
+    </header>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>I study how much of a model's performance comes from scale and how much from the right structure. My work spans efficient Vision Transformers, representation learning and symmetry, and scientific machine learning. I am a two-time Google Summer of Code contributor with ML4Sci, and I founded <a class="nowrap" href="https://github.com/krishoncloud/delta-v" target="_blank" rel="noopener">Delta-V</a>, an intelligence layer for CFD solvers.</p>
+    </section>
+
+    <section id="interests">
+      <h2>Research Interests</h2>
+      <ul class="interests">
+        <li>Vision Transformers</li>
+        <li>Representation Learning &amp; Symmetry</li>
+        <li>Scientific ML</li>
+        <li>Tabular Foundation Models</li>
+        <li>NLP &amp; RAG</li>
+      </ul>
+    </section>
+
+    <section id="publications">
+      <h2>Publications</h2>
+      <ol class="pubs">
+        <li>
+          <a class="pub-title" href="papers/symmetry-alignment.html">Symmetry Alignment Across Depth in Transformer Merging</a>
+          <div class="authors">Krishna Mudgal<sup>*</sup>, Tasmayu Swain<sup>*</sup>, <strong>Krish Malik</strong><sup>*</sup> <span class="note">(<sup>*</sup>equal contribution)</span></div>
+          <div class="venue">NeurIPS 2026 Workshops: NeurReps and NewInML (Accepted)</div>
+          <div class="btns">
+            <a href="papers/symmetry-alignment.html">Paper page</a>
+            <a href="papers/symmetry-alignment.pdf">PDF</a>
+          </div>
+        </li>
+        <li>
+          <a class="pub-title" href="papers/symbolic-regression.html">Symbolic Regression via Order-Invariant Embeddings and Sparse Decoding</a>
+          <div class="authors"><strong>Krish Malik</strong>, Eric A. F. Reinhardt, Victor Baules, Nobuchika Okada, Sergei Gleyzer</div>
+          <div class="venue">NeurIPS 2025 ML4PS Workshop, San Diego. First author, presented in person.</div>
+          <div class="btns">
+            <a href="papers/symbolic-regression.html">Paper page</a>
+            <a href="papers/symbolic-regression.pdf">PDF</a>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+
+      <div class="job">
+        <div class="job-head">
+          <span class="org">Delta-V</span>
+          <span class="dates">Sep 2026 to Present</span>
+        </div>
+        <div class="role">Founder</div>
+        <p class="desc">An intelligence layer for CFD solvers that cuts the simulation runs a study needs.
+          <a href="https://github.com/krishoncloud/delta-v" target="_blank" rel="noopener">GitHub</a><span class="sep">&middot;</span><a href="https://krishmalik-delta-v.hf.space/" target="_blank" rel="noopener">Demo</a></p>
+        <ul>
+          <li>Lead a four-person team building a layer around OpenFOAM that plans which runs a study needs, warm-starts each new run from a learned model, and stops it once results settle; live at v1.4 on AWS.</li>
+          <li>NASA Rotor 37 transonic compressor (24-point RANS map): 31% less compute than a fixed budget, 21% less than chained restarts, 50% fewer iterations per point after the first 8; 16/16 warm starts within a 0.5% target.</li>
+          <li>Flow fields: matched POD-GP's 2D accuracy with half the runs (24 vs. 48). In 3D, 16 runs gave 43% lower field error than POD-GP with 32 (0.057 vs. 0.100).</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <span class="org">Google Summer of Code 2026 <span class="sub">| ML4Sci, E2E CMS project</span></span>
+          <span class="dates">May 2026 to Sep 2026</span>
+        </div>
+        <div class="role">Contributor<span class="sep">&middot;</span><a href="https://github.com/ML4SCI/CMS/tree/main/E2E/E2E_DepthViT_Krish_Malik" target="_blank" rel="noopener">Repository</a></div>
+        <ul>
+          <li>Designed DepthViT, a channel-asymmetric Vision Transformer for LHC jet classification combining per-channel embeddings, channel-wise attention, and Hierarchical Attention Pooling (HAP).</li>
+          <li>Scaling study from 165K to 22M parameters on HLS4ML jets: +1.69 pts Top-1 over matched-budget ViT-Tiny at 5.4M and parity with ViT-Small at 22M, both at fewer FLOPs.</li>
+          <li>Trained on NERSC Perlmutter (4x A100, SLURM).</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <span class="org">Lexsi Labs</span>
+          <span class="dates">Apr 2026 to May 2026</span>
+        </div>
+        <div class="role">AI Research Intern, Paris team, remote<span class="sep">&middot;</span><a href="https://github.com/Lexsi-Labs/TabTune/tree/main/tabtune/distillation" target="_blank" rel="noopener">Repository</a></div>
+        <ul>
+          <li>Built and shipped knowledge-distillation pipelines for tabular foundation models in the open-source TabTune library.</li>
+          <li>Benchmarked TabPFN v2.6, TabICL v2, OrionMSP v1.5 vs. CatBoost and XGBoost on 250+ datasets.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <span class="org">University of Alabama <span class="sub">| ML4Sci</span></span>
+          <span class="dates">Jan 2026 to Apr 2026</span>
+        </div>
+        <div class="role">Machine Learning Research Collaborator</div>
+        <ul>
+          <li>Ran linear-attention ViT ablations on ImageNet (PyTorch Lightning, bf16, NERSC Perlmutter), isolating the effect of attention-head design on efficiency and representation quality.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <span class="org">iXchange</span>
+          <span class="dates">Aug 2025 to Nov 2025</span>
+        </div>
+        <div class="role">Machine Learning Intern</div>
+        <ul>
+          <li>Built web-crawling and NLP pipelines over 100K+ documents; improved text-classification accuracy by 30%.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <span class="org">Google Summer of Code 2025 <span class="sub">| ML4Sci, SYMBA</span></span>
+          <span class="dates">May 2025 to Sep 2025</span>
+        </div>
+        <div class="role">Contributor<span class="sep">&middot;</span><a href="https://github.com/krishoncloud/SYMBA/tree/main/SYMBA_REG/SymbolicGPT_Krish_Malik" target="_blank" rel="noopener">Repository</a></div>
+        <ul>
+          <li>Built a sequence-to-sequence symbolic regression framework pairing order-invariant set embeddings (T-Net) with a GPT decoder over 100+ Feynman-style equations: 92.8% exact recovery, 99.6% token accuracy.</li>
+          <li>Extended into a first-author NeurIPS 2025 ML4PS paper.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="service">
+      <h2>Service and Activities</h2>
+      <ul class="plain">
+        <li>Reviewer: ML4PS 2026 (invited); NeurReps Workshop, NeurIPS 2026 (volunteer).</li>
+        <li>Taught multiple paid sessions on ML research, offline and online, for students and working professionals.</li>
+        <li>General Secretary, BYTE (MAIT Tech Society), 2024 to Present: lead the ML, Cybersecurity and Dev teams.</li>
+      </ul>
+    </section>
+
+    <footer>
+      <span>Last updated: December 2026</span>
+      <span>&copy; Krish Malik</span>
+    </footer>
+
+  </main>
+</body>
+</html>
